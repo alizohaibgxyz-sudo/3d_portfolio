@@ -6,5 +6,8 @@ import react from '@vitejs/plugin-react'
    plugins: [
        react(),
        tailwindcss(),
-   ]
+   ],
+     build:{
+       chunkSizeWarningLimit:10000
+     }
  })

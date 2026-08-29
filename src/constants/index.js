@@ -250,7 +250,7 @@ const testimonials = [
 const socialImgs = [
     {
         name: "insta",
-        url: "https://www.instagram.com/",
+        url: "https://www.instagram.com/guru_1912___/",
         imgPath: "/images/insta.png",
     },
     {
@@ -265,7 +265,7 @@ const socialImgs = [
     },
     {
         name: "linkedin",
-        url: "https://www.linkedin.com/",
+        url: "https://www.linkedin.com/in/ali-zohaib-b62290432/",
         imgPath: "/images/linkedin.png",
     },
 ];
